@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pública — Agencia Publicitaria</title>
+  <meta name="description" content="Pública — Agencia publicitaria. Creatividad, estrategia y resultados." />
+  <style>
+    :root{
+      --yellow: #ffcc00;
+      --orange: #ff8c00;
+      --light-blue: #8dd9ff;
+      --cream: #fff8e7;
+      --dark: #2b2b2b;
+      font-family: 'Poppins', system-ui, sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:linear-gradient(180deg,var(--cream),var(--light-blue));color:var(--dark);}
+
+    header{
+      background:linear-gradient(90deg,var(--yellow),var(--orange));
+      padding:20px 0;
+      box-shadow:0 4px 10px rgba(0,0,0,0.3);
+      border-bottom:4px solid var(--light-blue);
+    }
+    header .container{
+      max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:0 20px;
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{height:60px;width:auto;border-radius:10px;box-shadow:0 4px 8px rgba(0,0,0,0.3)}
+    .brand h1{font-size:1.8rem;color:var(--dark)}
+    nav a{color:var(--dark);text-decoration:none;margin-left:20px;font-weight:600;transition:color 0.3s}
+    nav a:hover{color:var(--orange)}
+
+    main{max-width:1100px;margin:auto;padding:40px 20px}
+
+    .hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:30px;margin-bottom:40px}
+    .hero-text{flex:1}
+    .hero-text h2{font-size:2.4rem;margin-bottom:10px;color:var(--orange)}
+    .hero-text p{line-height:1.6;margin-bottom:20px;color:var(--dark)}
+    .cta{background:var(--yellow);color:var(--dark);padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:700;box-shadow:0 5px 15px rgba(0,0,0,0.3)}
+
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-bottom:50px}
+    .service-card{background:var(--cream);border-left:6px solid var(--orange);border-radius:10px;padding:20px;transition:transform 0.3s,box-shadow 0.3s;box-shadow:0 2px 6px rgba(0,0,0,0.15)}
+    .service-card:hover{transform:translateY(-5px);box-shadow:0 4px 12px rgba(0,0,0,0.25)}
+    .service-card h3{color:var(--orange);margin-bottom:8px}
+
+    .team{display:flex;flex-wrap:wrap;gap:20px;margin-bottom:40px}
+    .person{background:var(--cream);padding:20px;border-radius:12px;flex:1;min-width:260px;display:flex;gap:15px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,0.15)}
+    .avatar{width:70px;height:70px;border-radius:50%;background:linear-gradient(135deg,var(--yellow),var(--orange));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.2rem;color:var(--dark)}
+
+    form{display:flex;flex-direction:column;gap:15px;background:var(--cream);padding:25px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.2)}
+    input,textarea{padding:12px;border:2px solid var(--light-blue);border-radius:8px;background:var(--white);color:var(--dark);font-size:1rem}
+    input::placeholder,textarea::placeholder{color:#555}
+    button{background:var(--orange);color:var(--white);border:none;padding:12px;border-radius:10px;font-weight:700;cursor:pointer;transition:background 0.3s}
+    button:hover{background:#ffa733}
+
+    footer{margin-top:50px;background:var(--yellow);padding:20px;text-align:center;border-top:4px solid var(--orange);color:var(--dark);font-weight:600}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <img src="logo.jpg" alt="Logo Pública">
+        <h1>Pública</h1>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Creatividad que transforma marcas</h2>
+        <p>En Pública impulsamos el crecimiento de empresas a través de estrategias de comunicación, producción audiovisual y diseño innovador. Tu marca merece destacar, y nosotros hacemos que suceda.</p>
+        <a href="#contacto" class="cta">Contáctanos</a>
+      </div>
+      <img src="logo.jpg" alt="Equipo Pública" style="max-width:300px;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.2)">
+    </section>
+
+    <section id="servicios" class="services">
+      <div class="service-card">
+        <h3>Branding</h3>
+        <p>Diseño de identidad visual, logotipos y estrategias de posicionamiento de marca.</p>
+      </div>
+      <div class="service-card">
+        <h3>Marketing Digital</h3>
+        <p>Campañas en redes sociales, Google Ads y manejo de comunidad digital.</p>
+      </div>
+      <div class="service-card">
+        <h3>Producción Audiovisual</h3>
+        <p>Videos corporativos, comerciales, reels y fotografía profesional para tu marca.</p>
+      </div>
+      <div class="service-card">
+        <h3>Diseño Gráfico</h3>
+        <p>Material visual impreso y digital con estilo moderno y profesional.</p>
+      </div>
+    </section>
+
+    <section id="equipo" class="team">
+      <div class="person">
+        <div class="avatar">JM</div>
+        <div>
+          <strong>Joel Martinez</strong><br>
+          <span>CEO & Co-fundador</span><br>
+          <small>Lidera la estrategia de marca y relaciones con clientes.</small>
+        </div>
+      </div>
+      <div class="person">
+        <div class="avatar">JM</div>
+        <div>
+          <strong>Jefferson Martinez</strong><br>
+          <span>CEO & Co-fundador</span><br>
+          <small>Dirige producción, creatividad y operaciones generales.</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2 style="color:var(--orange);margin-bottom:10px">Contáctanos</h2>
+      <p style="margin-bottom:20px">Completa el siguiente formulario y nos pondremos en contacto contigo lo antes posible.</p>
+      <form action="https://formsubmit.co/bryanjoel009@gmail.com" method="POST">
+        <input type="hidden" name="_next" value="https://tu-dominio.com/gracias.html">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="nombre" placeholder="Tu nombre o empresa" required>
+        <input type="email" name="correo" placeholder="Tu correo" required>
+        <textarea name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí" required></textarea>
+        <button type="submit">Enviar Mensaje</button>
+      </form>
+      <div style="margin-top:15px;text-align:center">
+        <p>Síguenos en <a href="https://www.instagram.com/publica_gt?igsh=MWU3ZjBwcHloZ3A3dg==" target="_blank" style="color:var(--orange);font-weight:600;text-decoration:none">@publica_gt</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Pública — Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
+
